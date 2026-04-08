@@ -1,0 +1,15 @@
+{
+  "name": "bakerman-1727",
+  "version": "1.0.0",
+  "description": "Bakerman 1727 - Custom Cakes & Baked Goods by Lauren Riché",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}
